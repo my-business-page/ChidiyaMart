@@ -52,3 +52,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
  .cap-card p{font-size:11px}
  .catalogue-preview{margin-top:12px}
 }
+
+
+/* Official Chidiyaa Mart logo */
+.brand-mark{transform:none;border:0;width:48px;height:48px;overflow:hidden;background:transparent}
+.brand-mark span{transform:none}
+.brand-mark img{width:100%;height:100%;object-fit:contain;display:block}
+.emblem{inset:12% 5% 10%}
+.hero-logo{display:block;width:100%;max-width:390px;max-height:100%;object-fit:contain;mix-blend-mode:screen;filter:drop-shadow(0 10px 22px rgba(0,0,0,.12))}
+.catalogue-logo{width:190px;height:190px;max-width:100%;object-fit:contain;border-radius:50%;margin:18px 0 8px;box-shadow:0 6px 20px rgba(0,0,0,.14)}
+@media(max-width:650px){.brand-mark{width:42px;height:42px}.hero-logo{max-width:100%}.catalogue-logo{width:175px;height:175px}}
